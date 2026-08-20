@@ -24,6 +24,6 @@
 
 📍 Based in Phuket, Thailand · Remote
 
-💬 Open to interesting projects, collaborations, and engineering opportunities — feel free to reach out.
+💬 Open to interesting projects, collaborations, and engineering opportunities, feel free to reach out.
 
 📫 **[LinkedIn](https://www.linkedin.com/in/mttetc/) · [Website](https://mttetc.com/)**
